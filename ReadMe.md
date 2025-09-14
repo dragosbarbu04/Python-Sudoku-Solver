@@ -5,7 +5,7 @@ An interactive Sudoku game built with **Python** and **Pygame**. This project al
 
 ---
 
-## Features 📋
+## Features
 
 * **Interactive Gameplay:**
     * A new, valid Sudoku board is randomly generated each time you start the game.
@@ -20,7 +20,7 @@ An interactive Sudoku game built with **Python** and **Pygame**. This project al
 
 ---
 
-## How it Works 🧠
+## How it Works
 
 The project is split into two main components:
 
@@ -29,14 +29,14 @@ The project is split into two main components:
 
 ---
 
-## Technologies Used 🛠️
+## Technologies Used
 
 * **Language:** Python 3
 * **Library:** Pygame (for the graphical user interface and user interaction)
 
 ---
 
-## Setup and Installation ⚙️
+## Setup and Installation
 
 1.  **Prerequisites:** Ensure you have Python 3 installed.
 2.  **Install Pygame:** You will need to install the Pygame library. Open your terminal or command prompt and run:
@@ -46,7 +46,7 @@ The project is split into two main components:
 
 ---
 
-## How to Run ▶️
+## How to Run 
 
 There are two ways to run this project:
 
